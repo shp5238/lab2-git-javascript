@@ -109,3 +109,6 @@ console.log('power(2, 8) =', power(2, 8)); // expect 256
 console.log('sqrt(16) =', sqrt(16)); // expect 4
 console.log('factorial(5) =', factorial(5)); // expect 120
 */
+
+
+export { add, subtract, multiply, divide, power, sqrt, factorial };
