@@ -4,7 +4,6 @@
  * @author 'Shreya P'
 */
 
-
 // Imports
 import * as math from './math.js';
 import * as strings from './strings.js';
@@ -27,4 +26,3 @@ console.log('capitalize("javascript") =', strings.capitalize('javascript')); // 
 console.log('countVowels("hello world") =', strings.countVowels('hello world')); // expect 3
 console.log('isPalindrome("racecar") =', strings.isPalindrome('racecar')); // expect true
 console.log('isPalindrome("hello") =', strings.isPalindrome('hello'));     // expect false
-
