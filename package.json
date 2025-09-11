@@ -1,0 +1,13 @@
+{
+  "name": "lab2-git-javascript",
+  "version": "1.0.0",
+  "description": "Basic JavaScript utilities with Git.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Shreya Pasupuleti",
+  "license": "MIT",
+  "type": "commonjs"
+}
