@@ -54,6 +54,10 @@ export function countVowels(str) {
  * @returns {boolean} True if palindrome
  */
 export function isPalindrome(str) {
+  if (typeof str === 'number'){
+    throw new Error('Input must be a string'); 
+  }
+
   if (typeof str !== 'string') {
     throw new Error('Input must be a string');
   }
@@ -61,5 +65,3 @@ export function isPalindrome(str) {
   const reversed = cleaned.split('').reverse().join('');
   return cleaned === reversed;
 }
-
-

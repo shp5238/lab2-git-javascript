@@ -11,6 +11,9 @@
  * @returns {number} Sum of a and b
 */
 function add(a, b){
+    if((typeof a!== "number") || (typeof b !== "number")){
+        throw new Error("Add numbers only");
+    }
     return a + b; 
 }
 
@@ -21,6 +24,9 @@ function add(a, b){
  * @returns {number} Difference of a and b
 */ 
 function subtract(a,b){
+    if((typeof a!== "number") || (typeof b !== "number")){
+        throw new Error("Add numbers only");
+    }
     return a-b; 
 }
 

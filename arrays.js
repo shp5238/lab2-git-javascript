@@ -13,6 +13,7 @@ export function sum(arr){
     if (!Array.isArray(arr)){
         throw new Error('Input must be an array');
     }
+
     return arr.reduce((acc,num) => acc + num, 0);
 }
 
@@ -25,6 +26,7 @@ export function average(arr){
     if (!Array.isArray(arr) || arr.length === 0){ 
         throw new Error('Input must be a non-empty array');
     }
+
     return sum(arr) / arr.length;
 }
 
@@ -46,6 +48,10 @@ export function filterEven(arr){
  * @returns {number[]} Array of odd numbers
  */
 export function filterOdd(arr){
+    if (arr.length === 0){
+        return arr; 
+    }
+
     if (!Array.isArray(arr)){
         throw new Error('Input must be an array');
     }
