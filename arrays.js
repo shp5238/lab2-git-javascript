@@ -10,7 +10,10 @@
  * @returns {number} Sum of all elements
  */
 export function sum(arr){
-    return "stubbed";
+    if (!Array.isArray(arr)){
+        throw new Error('Input must be an array');
+    }
+    return arr.reduce((acc,num) => acc + num, 0);
 }
 
 /**
@@ -19,7 +22,10 @@ export function sum(arr){
  * @returns {number} Average value
  */
 export function average(arr){
-    return "stubbed"; 
+    if (!Array.isArray(arr) || arr.length === 0){ 
+        throw new Error('Input must be a non-empty array');
+    }
+    return sum(arr) / arr.length;
 }
 
 /**
@@ -28,7 +34,10 @@ export function average(arr){
  * @returns {number[]} Array of even numbers
  */
 export function filterEven(arr){
-    return "stubbed"; 
+    if (!Array.isArray(arr)){ 
+        throw new Error('Input must be an array');
+    }
+    return arr.filter(num => num%2 === 0);
 }
 
 /**
@@ -37,7 +46,10 @@ export function filterEven(arr){
  * @returns {number[]} Array of odd numbers
  */
 export function filterOdd(arr){
-    return "stubbed"; 
+    if (!Array.isArray(arr)){
+        throw new Error('Input must be an array');
+    }
+    return arr.filter(num => num%2 !== 0);
 }
 
 /**
@@ -46,5 +58,8 @@ export function filterOdd(arr){
  * @returns {number[]} Array with unique values
  */
 export function removeDuplicates(arr){
-    return "stubbed"; 
+    if (!Array.isArray(arr)){
+        throw new Error('Input must be an array');
+    }
+    return [...new Set(arr)];
 }

@@ -7,6 +7,7 @@
 // Imports
 import * as math from './math.js';
 import * as strings from './strings.js';
+import * as arrays from './arrays.js';
 
 // Test the Math module
 console.log('=== Testing Math Module ===');
@@ -26,3 +27,15 @@ console.log('capitalize("javascript") =', strings.capitalize('javascript')); // 
 console.log('countVowels("hello world") =', strings.countVowels('hello world')); // expect 3
 console.log('isPalindrome("racecar") =', strings.isPalindrome('racecar')); // expect true
 console.log('isPalindrome("hello") =', strings.isPalindrome('hello'));     // expect false
+
+//Test the Arrays module
+console.log('\n=== Testing Array Module ===');
+const testArray = [1, 2, 3, 4, 5, 6];
+const dupArray = [1, 2, 2, 3, 3, 4];
+console.log('Test array:', testArray);
+console.log('sum =', arrays.sum(testArray));
+console.log('average =', arrays.average(testArray));
+console.log('filterEven =', arrays.filterEven(testArray));
+console.log('filterOdd =', arrays.filterOdd(testArray));
+console.log('\nArray with duplicates:', dupArray);
+console.log('removeDuplicates =', arrays.removeDuplicates(dupArray));
